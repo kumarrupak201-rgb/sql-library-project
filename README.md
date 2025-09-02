@@ -1,6 +1,6 @@
 # Library Management System (SQL Project)
 
-## roject Overview
+## Project Overview
 This is a simple SQL project built in **MySQL Workbench**.  
 The project manages a small library with three entities:
 - Books
